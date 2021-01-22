@@ -33,16 +33,8 @@ The following parameters are available:
 For example:
 
 ```scala
-  val protectedPages = HttpService {
-    case GET -> _ =>
-      Ok(div()(
-        h1()("Protected Page")
-      ))
-  }
-
-  val authedProtectedPages =
-    Session.sessionManagement(sessionConfig)
-      .compose(SecurityFilterMiddleware.securityFilter(config))
-      .apply(protectedPages)
-  }
+  def routes: AuthedRoutes[util.collection[CommonProfile], IO] = {
+    AuthedRoutes.of[util.collection[CommonProfile], IO] {
+      case GET -> Root as user =>
+        ???
 ```
