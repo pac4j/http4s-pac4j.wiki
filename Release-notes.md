@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 3.0.0:**
+- Update to pac4j v5.1.5
+- Update to http4s v0.22
+
 **Version 2.0.1:**
 - Fix http4s version to 0.21.6
 
