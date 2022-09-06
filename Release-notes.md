@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 4.1.0**:
+- Pass AES keys as `List` of `Byte` (instead of `String`)
+
 **Version 4.0.0:**
 - Update to http4s v0.23
 - Use `Dispatcher` instead of `Blocker`
