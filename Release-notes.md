@@ -1,5 +1,20 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 4.4.0**:
+- Create `GenericSessionStore` and `SessionRepository` for user defined Session storage
+
+**Version 4.3.0**:
+- Enable unit testing for scala 3
+- Add support for SameSite Cookie Attribute
+- Create Session only if necessary in `Http4sCacheSessionStore`
+- allow to configure `SecurityLogic` for `SecurityFilterMiddleware`
+- fix deprecations for `getSessionStore`
+
+**Version 4.2.0**:
+- support post form requests in `Http4sWebContext`
+- Replace `Pac4jUserProfiles` case class with type alias to fix cast exception
+- Update dependeny libaries scala versions and sbt
+
 **Version 4.1.0**:
 - Pass AES keys as `List` of `Byte` (instead of `String`)
 
