@@ -16,4 +16,3 @@
 * [Release notes](https://github.com/pac4j/http4s-pac4j/wiki/Release-Notes)
 * [Release process](https://github.com/pac4j/http4s-pac4j/wiki/Release-process)
 * [Migration guide](https://github.com/pac4j/http4s-pac4j/wiki/Migration-guide)
-* [Next version](https://github.com/pac4j/http4s-pac4j/wiki/Next-version)
